@@ -1,0 +1,71 @@
+NOTICE OF ORIGINAL AUTHORSHIP AND CONCEPT OWNERSHIP
+NyxCore — Intelligent Disk Management System
+
+Author:     Saon Biswas
+Contact:    saonbis75@gmail.com
+Created:    2025
+Version:    0.1.0-alpha
+
+─────────────────────────────────────────────────────────────────────────────
+
+ORIGINAL CONCEPT
+
+NyxCore is an original concept conceived and developed solely by Saon Biswas.
+
+The core idea protected under this notice is:
+
+  An integrated, AI-augmented disk management system that combines:
+
+  1. Intelligent file scanning with automated risk classification — using a
+     rule-based engine to categorise files by type, age, size, and behavioural
+     risk signals (e.g. suspicious extensions, hidden attributes, location
+     anomalies).
+
+  2. Natural language control via a conversational AI interface — where a user
+     can issue plain-language commands ("scan my downloads", "quarantine
+     suspicious files older than 30 days") that are parsed by a large language
+     model and translated into structured tool calls against the underlying
+     disk management engine, with mandatory human confirmation required before
+     any destructive operation is executed.
+
+  3. A quarantine vault system — a cryptographically verified (SHA-256)
+     holding area for files moved off the live filesystem, with full restore
+     and audit capability, ensuring no irreversible data loss without explicit
+     user approval.
+
+  4. Startup impact analysis — automated inspection and scoring of Windows
+     startup entries by performance impact and security risk, with actionable
+     recommendations, without modifying any system state unless explicitly
+     directed by the user.
+
+  5. Scheduled autonomous maintenance — a job scheduler that runs scans and
+     duplicate detection on a configurable cadence, surfacing results through
+     a unified dashboard and alert system.
+
+  The combination of these five subsystems under a single, locally-run desktop
+  application — with the AI chat layer acting as a translator between human
+  intent and system operations rather than replacing human decision-making —
+  constitutes the original intellectual contribution of this work.
+
+─────────────────────────────────────────────────────────────────────────────
+
+TECHNOLOGY STACK
+
+  Backend:   Python · FastAPI · asyncpg · PostgreSQL (Supabase)
+  Frontend:  React 18 · TypeScript · Vite · Tailwind CSS
+  AI Layer:  Anthropic Claude API (claude-sonnet-4)
+  Desktop:   Tauri (planned packaging)
+  Platform:  Windows (primary target)
+
+─────────────────────────────────────────────────────────────────────────────
+
+COPYRIGHT STATEMENT
+
+Copyright (c) 2025–present Saon Biswas. All Rights Reserved.
+
+This notice serves as a timestamped record of original authorship and concept
+ownership. The ideas, architecture, and implementation described in this
+document were created independently by Saon Biswas and have not been derived
+from any third-party proprietary work.
+
+See LICENSE for the full terms governing use of this software.

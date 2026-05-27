@@ -1,0 +1,212 @@
+# SOFTWARE REQUIREMENT SPECIFICATION (SRS)
+
+## 1. Introduction
+
+### 1.1 Purpose
+
+The purpose of this project is to develop a **Hybrid Intelligent Disk Management System** that analyzes, classifies, and safely manages disk clutter using a combination of a **local agent** and a **cloud-based backend**.
+
+### 1.2 Scope
+
+The system provides:
+
+* Intelligent file classification
+* Suspicious file detection
+* Safe cleanup via quarantine
+* Disk analytics and visualization
+* Historical tracking and insights
+
+The system avoids direct deletion of files and prioritizes safety and explainability.
+
+### 1.3 Definitions
+
+* **Local Agent**: A system-level service running on the user's machine with access to the file system
+* **Quarantine**: A safe storage area for temporarily removed files
+* **Risk Score**: A computed value indicating how suspicious a file is
+
+---
+
+## 2. Overall Description
+
+### 2.1 Product Perspective
+
+The system follows a **hybrid architecture**:
+
+* Local Agent → handles file system operations
+* Cloud Backend → handles analytics and storage
+* Frontend → provides visualization and control
+
+### 2.2 Product Functions
+
+* Scan system directories
+* Classify files into categories
+* Detect suspicious files
+* Suggest safe cleanup actions
+* Perform cleanup via quarantine
+* Restore quarantined files
+* Display disk analytics
+* Track history and user actions
+
+---
+
+## 3. System Features
+
+### 3.1 Intelligent File Classification
+
+* Categorizes files into:
+
+  * System-critical
+  * Temporary/cache
+  * User files
+  * Suspicious files
+* Uses:
+
+  * File path
+  * File type
+  * Last accessed time
+
+---
+
+### 3.2 Suspicious File Detection
+
+* Flags:
+
+  * Unknown executables
+  * Hidden files
+  * Recently created large files
+* Provides:
+
+  * Risk score (0–100)
+  * Explanation for flagging
+
+---
+
+### 3.3 Safe Cleanup System
+
+* Moves files to quarantine instead of deleting
+* Maintains logs of all actions
+* Supports file restoration
+
+---
+
+### 3.4 Disk Insights Dashboard
+
+* Displays:
+
+  * Disk usage breakdown
+  * Junk vs useful files
+  * Before/after cleanup comparison
+
+---
+
+### 3.5 Automation and Scheduling
+
+* Periodic scan execution
+* Disk usage threshold alerts
+
+---
+
+### 3.6 Learning Behavior
+
+* Tracks user decisions
+* Improves recommendations over time
+
+---
+
+### 3.7 Duplicate File Detection
+
+* Uses hashing to identify duplicates
+* Suggests removal
+
+---
+
+### 3.8 Startup Impact Analyzer
+
+* Identifies heavy startup programs
+* Suggests optimization
+
+---
+
+### 3.9 Explainable Recommendations
+
+* Provides human-readable explanations:
+
+  * “This file is temporary and safe to delete”
+
+---
+
+## 4. External Interface Requirements
+
+### 4.1 User Interface
+
+* Web-based dashboard (React + TypeScript)
+
+---
+
+### 4.2 API Interface
+
+Endpoints include:
+
+* POST /scan
+* GET /results
+* POST /analyze
+* POST /clean
+* POST /restore
+* GET /history
+
+---
+
+### 4.3 Hardware Interface
+
+* User’s local machine
+
+---
+
+### 4.4 Software Interface
+
+* FastAPI backend
+* Supabase database
+
+---
+
+## 5. Non-Functional Requirements
+
+### 5.1 Performance
+
+* Efficient and asynchronous scanning
+
+### 5.2 Safety
+
+* No deletion of system-critical files
+* Mandatory quarantine usage
+
+### 5.3 Reliability
+
+* Logging and recovery mechanisms
+
+### 5.4 Scalability
+
+* Modular architecture
+
+### 5.5 Security
+
+* Input validation
+* Restricted directory access
+
+---
+
+## 6. System Architecture
+
+* Frontend (React)
+* Cloud Backend (FastAPI)
+* Local Agent (Python)
+* Database (Supabase)
+* File System (Local OS)
+
+---
+
+## 7. Future Enhancements
+
+* Machine learning-based classification
+* Cross-platform support
+* Real-time monitoring

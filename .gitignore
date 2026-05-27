@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Test / coverage
+.pytest_cache/
+pytest-cache-files-*/
+htmlcov/
+.coverage
+*.cover
+
+# Logs & databases
+*.log
+logs/
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env.local
+
+# Tauri (future packaging)
+src-tauri/target/
+*.app
+*.dmg
+*.msi
+*.deb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/settings.json
+.idea/
+*.swp
+
+# Claude memory (local only)
+.claude/

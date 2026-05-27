@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#000000"/>
+  <defs>
+    <g id="petal">
+      <ellipse cx="0" cy="-22" rx="2"  ry="2"/>
+      <ellipse cx="0" cy="-21" rx="3"  ry="4"/>
+      <ellipse cx="0" cy="-20" rx="4"  ry="6"/>
+      <ellipse cx="0" cy="-19" rx="5"  ry="8"/>
+      <ellipse cx="0" cy="-18" rx="6"  ry="10"/>
+      <ellipse cx="0" cy="-17" rx="7"  ry="12"/>
+      <ellipse cx="0" cy="-16" rx="8"  ry="14"/>
+      <ellipse cx="0" cy="-15" rx="9"  ry="16"/>
+      <ellipse cx="0" cy="-14" rx="10" ry="18"/>
+      <ellipse cx="0" cy="-13" rx="11" ry="20"/>
+      <ellipse cx="0" cy="-12" rx="12" ry="22"/>
+      <ellipse cx="0" cy="-11" rx="13" ry="23"/>
+      <ellipse cx="0" cy="-10" rx="14" ry="24"/>
+      <ellipse cx="0" cy="-9.5" rx="15" ry="25"/>
+      <ellipse cx="0" cy="-9"   rx="16" ry="26"/>
+      <ellipse cx="0" cy="-8.5" rx="17" ry="27"/>
+      <ellipse cx="0" cy="-8"   rx="18" ry="27.5"/>
+    </g>
+  </defs>
+  <g transform="translate(50,50)" stroke="white" stroke-width="0.45" fill="none" stroke-opacity="0.88">
+    <use href="#petal" transform="rotate(0)"/>
+    <use href="#petal" transform="rotate(72)"/>
+    <use href="#petal" transform="rotate(144)"/>
+    <use href="#petal" transform="rotate(216)"/>
+    <use href="#petal" transform="rotate(288)"/>
+    <polygon points="0,-9 -7.8,4.5 7.8,4.5" stroke-width="0.7"/>
+  </g>
+</svg>
